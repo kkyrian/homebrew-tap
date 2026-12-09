@@ -1,6 +1,6 @@
 cask "tapeup" do
-  version "0.1.8"
-  sha256 "009d87e209cb99b0901fd556da73e679e45329368059cf7ab32808a5474e0fac"
+  version "0.1.9"
+  sha256 "6715cc9285d20c4b219bc5eab5b0cd254b3f2b07d0829e3d4852f1b69dd9c308"
 
   url "https://github.com/kkyrian/tapeup/releases/download/v#{version}/TapeUp.dmg"
   name "TapeUp"
